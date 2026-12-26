@@ -20,5 +20,6 @@ def main():
     FData = list(filterX(CheckEven,Data)) #kay kam karaychay , kashavr karaychay
 
     print("Data after filter:",FData)
+    
 if __name__ == "__main__":
     main()
