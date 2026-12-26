@@ -23,7 +23,7 @@ def main():
 
     end_time = time.perf_counter()
 
-    print(f"Time required : {end_time - start_time:.4f}")
+    print(f"Time required : {end_time - start_time:.4f}") #f print formated .4f is after decimal 4 didgit
 
 if __name__ == "__main__":
     main()
