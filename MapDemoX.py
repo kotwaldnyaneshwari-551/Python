@@ -6,7 +6,7 @@ def main():
     print("Input data:",Data)
 
     FData =list( filter(CheckEven,Data))
-    print("Data afeter Filter:", FData)
+    print("Data After Filter:", FData)
  
     MData =list(map(Increment, FData))
     print("Data After Map:",MData)
